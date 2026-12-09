@@ -1,0 +1,1 @@
+Static GitHub Pages preview for repository Violetta. Run npm install and npm run build. Upload contents of out/ to repository root, including _next and .nojekyll. No backend or payment functionality; forms are preview only. Keep original full-stack project separately.
