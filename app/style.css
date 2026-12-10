@@ -8,3 +8,21 @@ header{position:fixed;inset:0 0 auto;background:linear-gradient(#080808c9,transp
 
 /* Full photographs without cropping */
 .tiles img,.portrait,.editorial-links img{width:100%;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;display:block}.editorial-links>a{aspect-ratio:auto;align-self:start}.editorial-links a:hover img,.tiles article:hover img{transform:none}.hero>img.hero-performer{object-fit:contain;object-position:right top}.hero-echo{background-size:contain}#contact a{text-decoration:underline;text-underline-offset:4px}section{scroll-margin-top:130px}
+
+/* Portrait phones: keep the full hero photograph below the fixed header. */
+@media (max-width: 760px) and (orientation: portrait) {
+  .hero {display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; min-height:0; padding:70px 0 24px; gap:0;}
+  .hero>img.hero-performer {position:relative; inset:auto; width:100%; height:auto; aspect-ratio:auto; object-fit:contain; object-position:center; transform:none!important; z-index:0; -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%); mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);}
+  .hero-echo,.hero .shade {display:none;}
+  .hero-copy {width:100%; max-width:none; padding:0 6%; margin-top:-8px;}
+  .hero .eyebrow {margin-bottom:12px;}
+  .hero .eyebrow:after {margin-top:10px;}
+  .hero h1 {font-size:clamp(62px,19vw,110px); margin-bottom:12px;}
+  .hero-copy .hero-sub {margin-bottom:20px;}
+  .hero-copy .hero-descriptor {margin-bottom:22px; letter-spacing:1.7px;}
+  .hero-descriptor span {margin:0 4px;}
+  .hero-actions {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;}
+  .hero-actions a {text-align:center; padding:13px 7px; font-size:10px; letter-spacing:1px; display:flex; align-items:center; justify-content:center; min-height:44px;}
+  .hero .scroll-cue {position:relative; inset:auto; margin:24px 6% 0;}
+  .hero-silk {height:24%;}
+}
