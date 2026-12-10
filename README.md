@@ -1,1 +1,3 @@
 Static GitHub Pages preview for repository Violetta. Run npm install and npm run build. Upload contents of out/ to repository root, including _next and .nojekyll. No backend or payment functionality; forms are preview only. Keep original full-stack project separately.
+
+Updated deployment: upload the contents of this ZIP directly to the existing GitHub Pages repository root. The deployed HTML, CSS and JavaScript were patched together because the supplied app source was older than the deployed export. Do not rebuild from app/ expecting an identical design. Booking remains preview-only. Confirm the contact phone before publishing; email was not provided. Browser testing has not been performed.
